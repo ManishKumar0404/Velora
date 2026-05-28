@@ -3,6 +3,7 @@ import { useNavigate } from 'react-router-dom';
 import ProductCard from '../components/ProductCard';
 import { useCart } from '../context/CartContext';
 import { request } from '../lib/api';
+import { publicUrl } from '../lib/publicUrl';
 
 export default function HomePage() {
   const [products, setProducts] = useState([]);
@@ -71,7 +72,7 @@ export default function HomePage() {
         <div className="featured-list">
           {featuredProducts.map((product) => (
             <article key={product._id} className="featured-item">
-              <img src={product.image} alt={product.title} />
+              <img src={publicUrl(product.image)} alt={product.title} />
               <div>
                 <h3>{product.title}</h3>
                 <p>{product.category}</p>

@@ -61,14 +61,31 @@ const seedProductsIfNeeded = async () => {
   }
 };
 
+const startListening = (port, retriesRemaining) =>
+  new Promise((resolve, reject) => {
+    const server = app.listen(port, () => {
+      resolve({ server, port });
+    });
+
+    server.on('error', (error) => {
+      if (error.code === 'EADDRINUSE' && !process.env.PORT && retriesRemaining > 0) {
+        resolve(startListening(port + 1, retriesRemaining - 1));
+        return;
+      }
+
+      reject(error);
+    });
+  });
+
 const startServer = async () => {
   await connectDB();
   await seedProductsIfNeeded();
 
-  const PORT = process.env.PORT || 5000;
-  app.listen(PORT, () => {
-    console.log(`Server running on port ${PORT}`);
-  });
+  const initialPort = Number(process.env.PORT) || 5000;
+  const maxRetries = process.env.PORT ? 0 : 10;
+  const { port } = await startListening(initialPort, maxRetries);
+
+  console.log(`Server running on port ${port}`);
 };
 
 startServer().catch((error) => {

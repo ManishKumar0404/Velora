@@ -2,6 +2,7 @@ import { useEffect, useState } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useCart } from '../context/CartContext';
 import { formatMoney, request } from '../lib/api';
+import { publicUrl } from '../lib/publicUrl';
 
 export default function ProductPage() {
   const { id } = useParams();
@@ -49,7 +50,7 @@ export default function ProductPage() {
   return (
     <section className="product-detail">
       <div className="product-detail-media">
-        <img src={product.image} alt={product.title} />
+        <img src={publicUrl(product.image)} alt={product.title} />
       </div>
       <div className="product-detail-copy">
         <p className="eyebrow">{product.category}</p>

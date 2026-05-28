@@ -1,5 +1,6 @@
 import { Link } from 'react-router-dom';
 import { formatMoney } from '../lib/api';
+import { publicUrl } from '../lib/publicUrl';
 
 function ratingLabel(value) {
   return `${value.toFixed(1)} / 5`;
@@ -9,7 +10,7 @@ export default function ProductCard({ product, onAdd }) {
   return (
     <article className="product-card">
       <Link to={`/products/${product._id}`} className="product-image-wrap">
-        <img src={product.image} alt={product.title} className="product-image" />
+        <img src={publicUrl(product.image)} alt={product.title} className="product-image" />
       </Link>
       <div className="product-card-body">
         <div className="product-card-top">
