@@ -1,0 +1,32 @@
+<svg width="1200" height="900" viewBox="0 0 1200 900" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="140" y1="80" x2="1070" y2="820" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#13243A"/>
+      <stop offset="1" stop-color="#09111D"/>
+    </linearGradient>
+    <linearGradient id="glow" x1="340" y1="140" x2="900" y2="770" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#FFB454" stop-opacity="0.7"/>
+      <stop offset="1" stop-color="#41D1B3" stop-opacity="0.45"/>
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="900" rx="48" fill="url(#bg)"/>
+  <circle cx="940" cy="180" r="190" fill="#41D1B3" fill-opacity="0.12"/>
+  <circle cx="250" cy="210" r="170" fill="#FFB454" fill-opacity="0.14"/>
+  <rect x="140" y="160" width="920" height="580" rx="42" fill="#0E1A2C" fill-opacity="0.9" stroke="rgba(255,255,255,0.12)"/>
+  <rect x="190" y="220" width="350" height="340" rx="28" fill="url(#glow)" fill-opacity="0.22"/>
+  <rect x="190" y="590" width="220" height="36" rx="18" fill="#FFB454" fill-opacity="0.8"/>
+  <rect x="190" y="642" width="150" height="16" rx="8" fill="#9FB0C7" fill-opacity="0.82"/>
+  <rect x="570" y="220" width="420" height="96" rx="22" fill="#111F33" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="570" y="340" width="420" height="96" rx="22" fill="#111F33" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="570" y="460" width="420" height="96" rx="22" fill="#111F33" stroke="rgba(255,255,255,0.08)"/>
+  <rect x="570" y="580" width="260" height="96" rx="22" fill="#111F33" stroke="rgba(255,255,255,0.08)"/>
+  <circle cx="260" cy="320" r="70" fill="#41D1B3" fill-opacity="0.22"/>
+  <circle cx="360" cy="370" r="46" fill="#FFB454" fill-opacity="0.24"/>
+  <path d="M260 270L305 320L260 370L215 320L260 270Z" fill="#F4F7FB" fill-opacity="0.75"/>
+  <path d="M664 257H900" stroke="#F4F7FB" stroke-opacity="0.82" stroke-width="14" stroke-linecap="round"/>
+  <path d="M664 378H870" stroke="#F4F7FB" stroke-opacity="0.68" stroke-width="14" stroke-linecap="round"/>
+  <path d="M664 498H940" stroke="#F4F7FB" stroke-opacity="0.54" stroke-width="14" stroke-linecap="round"/>
+  <path d="M664 618H830" stroke="#F4F7FB" stroke-opacity="0.66" stroke-width="14" stroke-linecap="round"/>
+  <text x="190" y="126" fill="#F4F7FB" font-family="Inter, Arial, sans-serif" font-size="38" font-weight="700">Velora Market</text>
+  <text x="190" y="154" fill="#9FB0C7" font-family="Inter, Arial, sans-serif" font-size="18">A simple, clean storefront image set</text>
+</svg>
